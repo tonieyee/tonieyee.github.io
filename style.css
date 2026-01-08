@@ -1,0 +1,66 @@
+/* Page background with linear gradient */
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #8995fe, #f57bef);
+  font-family: Arial, sans-serif;
+}
+
+/* Profile Card */
+.card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 30px;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect on card */
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Image */
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover; border: 3px solid #d3c7ee;
+ 
+  margin-bottom: 15px;
+}
+
+/* Student Name */
+h2 {
+  margin: 5px 0 5px;
+  color: #333;
+}
+
+/* Description text */
+p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Button styling */
+button {
+  background-color: #4ea0f7;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #0056b3;
+}
+
